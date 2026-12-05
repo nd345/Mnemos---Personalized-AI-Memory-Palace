@@ -1,3 +1,5 @@
+Live App Link: https://mnemosai.ai.studio/
+
 The Problem: 
 In the age of instant AI answers, people increasingly outsource remembering instead of actually learning. Yet critical fields, from aviation procedures and technical certifications to exams and complex workflows like medicine require fast, reliable human recall without looking things up. Traditional study apps rely on flat flashcards, while existing memory palace apps drop users into generic, unfamiliar 3D rooms that add mental friction instead of helping memory stick.
 
