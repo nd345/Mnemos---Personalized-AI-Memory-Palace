@@ -1,0 +1,6 @@
+{
+  "name": "Mnemos",
+  "description": "Transform study notes into creative, explorable 3D architectural memory palaces with spatial mnemonics and active recall tours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
